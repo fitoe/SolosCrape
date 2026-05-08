@@ -1,0 +1,25 @@
+{
+  "mode": "auto",
+  "max_pages": 3,
+  "max_items_per_list": 20,
+  "timeout": 10,
+  "workers": 2,
+  "total_timeout": 90,
+  "discover_sitemap": true,
+  "dry_run": false,
+  "links_only": false,
+  "include": "",
+  "exclude": "login|register|search|tag|privacy|terms|cart|user|admin|登录|注册|搜索|标签|隐私|条款|购物车|后台",
+  "report_md": true,
+  "handoff": true,
+  "preserve": false,
+  "notes": {
+    "dry_run": "只生成候选和索引，不抓正文，最省时间/token。",
+    "links_only": "抓入口页并抽链接，不扩展抓详情。",
+    "include": "正则；不为空时，只选择 URL/锚文本匹配的候选。",
+    "exclude": "正则；排除低价值链接。",
+    "report_md": "生成短报告，不包含大段正文。",
+    "handoff": "生成给后续整理器读取的交接文件。",
+    "preserve": "原样保真模式，适合资料归档。"
+  }
+}
